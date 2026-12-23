@@ -17,11 +17,11 @@
 ---
 
 <h1 align='center'>
-  Data/AI Engineer | Software Developer
+  Data/AI Engineer | Systems Engineer
 </h1>
 
 <p align="center"> 
-  I am a <b>Computer Science</b> student at De La Salle University – Dasmariñas specializing in AI integration, data pipelines, web  designs, and backend infrastructure. I focus on building/developing Web apps, ETL workflows, deploying n8n automation workflows, and turning complex data problems into streamlined, autonomous solutions while being able to integrated machine learning architectures.
+  I am a <b>Computer Science</b> Graduate at DLSU – Dasmariñas specializing in AI integration, data pipelines, web  designs, and backend infrastructure. I focus on building/developing Web apps, ETL workflows, deploying n8n automation workflows, and turning complex data problems into streamlined, autonomous solutions while being able to integrated machine learning architectures.
 </p>
 
 ---
